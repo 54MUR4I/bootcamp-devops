@@ -1,36 +1,18 @@
-\# Biodata Peserta
+# Biodata Peserta
 
+## Maklumat Peribadi
+- **Nama Penuh:** MUHAMMAD HABIBULLAH BIN ABDUL HAMID
 
+## Pekerjaan
+- **Jawatan Semasa:** INTERN
 
-\## Maklumat Peribadi
+## Hobi
+- 🎯 FOOTBALL,RUN,HACK
 
-\- \*\* Muhammad Habibullah Bin Abdul Hamid \*\*
+## Fun Fact
+> ADVENTUROUS 
 
-
-
-\## Pekerjaan
-
-\- \*\* --- \*\*
-
-
-
-\## Hobi
-
-\- 🎯 \[Run],\[Football],\[Hack]
-
-
-
-\## Fun Fact
-
-> \[Adventurous]
-
-
-
-\## Hubungi Saya
-
-\- 📧 Email: \[sxmurai98@gmail.com]
-
-\- 🔗 LinkedIn: \[https://www.linkedin.com/in/muhd-habibullah]
-
-\- 🐙 GitHub: \[54MUR4I]
-
+## Hubungi Saya
+- 📧 Email: sxmurai98@gmail.com
+- 🔗 LinkedIn: https://www.linkedin.com/in/muhd-habibullah
+- 🐙 GitHub: 54MUR4I
